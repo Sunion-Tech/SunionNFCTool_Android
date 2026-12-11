@@ -15,3 +15,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Claude Code 的本機權限設定（每台機器不同，不共用）
+.claude/settings.local.json
