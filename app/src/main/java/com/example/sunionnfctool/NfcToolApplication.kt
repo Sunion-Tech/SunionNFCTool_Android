@@ -2,15 +2,13 @@ package com.example.sunionnfctool
 
 import android.app.Application
 import android.util.Log
-import dagger.hilt.android.HiltAndroidApp
 import timber.log.Timber
 
-@HiltAndroidApp
-class HiltApplication: Application(){
+class NfcToolApplication : Application() {
     override fun onCreate() {
         super.onCreate()
 
-        if(BuildConfig.DEBUG){
+        if (BuildConfig.DEBUG) {
             Timber.plant(Timber.DebugTree())
         } else {
             Timber.plant(ReleaseTree())
@@ -18,14 +16,12 @@ class HiltApplication: Application(){
     }
 }
 
+// 不可在 Tree 內呼叫 Timber.*：會再派發回本 Tree 造成無限遞迴。
+// Timber 已把 Throwable 的 stack trace 附進 message，直接寫 Log 即可。
 class ReleaseTree : Timber.Tree() {
+    override fun isLoggable(tag: String?, priority: Int) = priority == Log.ERROR
+
     override fun log(priority: Int, tag: String?, message: String, t: Throwable?) {
-        if (priority == Log.ERROR) {
-            if (t != null) {
-                Timber.e(tag, message, t)
-            } else {
-                Timber.e(tag, message)
-            }
-        }
+        Log.println(priority, tag, message)
     }
 }
