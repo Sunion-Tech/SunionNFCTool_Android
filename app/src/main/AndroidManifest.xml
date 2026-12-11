@@ -5,6 +5,8 @@
     <uses-permission android:name="android.permission.NFC" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 讀寫完成提示：產線手機常開靜音，只靠聲音會沒有「可以拿開了」的訊號 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
 
     <application
         android:name=".NfcToolApplication"

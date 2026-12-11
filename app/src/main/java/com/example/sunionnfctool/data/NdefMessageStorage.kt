@@ -13,10 +13,10 @@ class NdefMessageStorage(context: Context) {
         sharedPreferences.edit().putString(key, encodedMessage).apply()
     }
 
-    // 讀取 NdefMessage
+    // 讀取 NdefMessage；資料損毀時當成沒有備份，不讓修復路徑閃退
     fun loadNdefMessage(key: String): NdefMessage? {
         val encodedMessage = sharedPreferences.getString(key, null) ?: return null
-        return decodeNdefMessage(encodedMessage)
+        return runCatching { decodeNdefMessage(encodedMessage) }.getOrNull()
     }
 
     // 刪除 NdefMessage
