@@ -1,0 +1,180 @@
+{
+  "model": "FI0052",
+  "productionList": [
+    {
+      "name": "0B1-GL6335-WG040N",
+      "detail":"X70359-2",
+      "board":"L2OB",
+      "type": "3003",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GC1335-WG040N2",
+      "detail":"X70814-2",
+      "board":"4KAI",
+      "type": "3101",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0F335-WG040",
+      "detail":"X72803-3",
+      "board":"O2OB(SK2)V100A",
+      "type": "3103",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0G335-WG040N",
+      "detail":"X72808-1",
+      "board":"O2OB(SK2)A74UV",
+      "type": "3103",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GCU335-WG040",
+      "detail":"X72810",
+      "board":"4KGI",
+      "type": "3105",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0T335-WG040",
+      "detail":"X72813",
+      "board":"4KKI",
+      "type": "3101",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GCK335-WG040N",
+      "detail":"X70911-2",
+      "board":"6KCI",
+      "type": "3203",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GC1335AJ-WG040N1",
+      "detail":"X70912-3",
+      "board":"SK4_O",
+      "type": "3201",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GCU335AJ-WG040",
+      "detail":"X72811",
+      "board":"6KGI",
+      "type": "3202",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GC1335AR-WG040",
+      "detail":"X70910",
+      "board":"6KAI_3",
+      "type": "3301",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GL7335-WG040",
+      "detail":"X71359",
+      "board":"L2OB",
+      "type": "3403",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0537900-WG040N1",
+      "detail":"X70505-5",
+      "board":"02HT",
+      "type": "4000",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0Z335-WG040",
+      "detail":"X70561-2",
+      "board":"02VT",
+      "type": "4100",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0Z335BK-WG040",
+      "detail":"X70902-1",
+      "board":"02VL",
+      "type": "4200",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0E335-WG040",
+      "detail":"X70906-2",
+      "board":"02VL",
+      "type": "4200",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0U335-WG040-00",
+      "detail":"X70907-2",
+      "board":"02VL",
+      "type": "4200",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0Z335BC-WG040",
+      "detail":"X70562-1",
+      "board":"02F2",
+      "type": "4300",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0Z335BCX-WG040",
+      "detail":"X70563-1",
+      "board":"02F2",
+      "type": "4300",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-G0Z335BCX-WG040 (3911)",
+      "detail":"X70563-2",
+      "board":"R2OB",
+      "type": "4300",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GL9335BNX-WG040",
+      "detail":"X70565-1",
+      "board":"R2OB",
+      "type": "4400",
+      "version": [ "107" ]
+    },
+    {
+      "name": "0B1-GD2335-WG040",
+      "detail":"X72802-5",
+      "board":"4KIB",
+      "type": "5002",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GD1335-WG040",
+      "detail":"X72806-3",
+      "board":"4KBB",
+      "type": "5005",
+      "version": [ "112", "113" ]
+    },
+    {
+      "name": "0B1-GC3335-WG040",
+      "detail":"X72807-2",
+      "board":"4KEB",
+      "type": "5001",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GZ9335-WG040",
+      "detail":"X72802-3",
+      "board":"Q2OB",
+      "type": "5102",
+      "version": [ "0" ]
+    },
+    {
+      "name": "0B1-GCY335-WG040",
+      "detail":"X72812-2",
+      "board":"6KII",
+      "type": "5102",
+      "version": [ "204" ]
+    }
+  ]
+}
